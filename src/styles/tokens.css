@@ -1,0 +1,129 @@
+/* ============================================================
+   Mevron design tokens — lifted from the Mevron Talent Platform
+   (MevronCareer/src/styles/tokens) so AutoApply looks like the
+   rest of the product.
+
+   Brand: Orange #FF9B04 · White · Black. The UI is black-forward
+   with orange as the signature accent. Orange is ALWAYS paired
+   with black text, never white — that pairing fails contrast.
+   ============================================================ */
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  /* Bundled with the extension: a remote font would be blocked by the
+     extension CSP, which forbids loading any off-package resource. */
+  src: url("/fonts/SpaceGrotesk-Variable.ttf") format("truetype-variations"),
+       url("/fonts/SpaceGrotesk-Variable.ttf") format("truetype");
+}
+
+:root {
+  /* ---- Brand primitives ---- */
+  --mv-orange: #ff9b04;
+  --mv-orange-600: #e88a00;
+  --mv-orange-400: #ffb340;
+  --mv-orange-100: #fff0d6;
+  --mv-orange-050: #fff8ec;
+
+  --mv-black: #0a0a0a;
+  --mv-white: #ffffff;
+
+  /* ---- Neutral ramp (warm-tinted greys) ---- */
+  --mv-ink-900: #141413;
+  --mv-ink-800: #292826;
+  --mv-ink-700: #44423d;
+  --mv-ink-600: #6b6862;
+  --mv-ink-500: #8c887f;
+  --mv-ink-400: #aba79d;
+  --mv-ink-300: #d2cec4;
+  --mv-ink-200: #e6e3db;
+  --mv-ink-100: #f1efe9;
+  --mv-ink-050: #f8f6f1;
+
+  /* ---- Semantic status ---- */
+  --mv-success: #1f8a5b;
+  --mv-success-bg: #e4f3ea;
+  --mv-warning: #c9851a;
+  --mv-warning-bg: #fdf0d2;
+  --mv-danger: #cf4124;
+  --mv-danger-bg: #fbe7e1;
+  --mv-info: #6b4ef0;
+  --mv-info-bg: #efe9fd;
+
+  /* ---- Surfaces ---- */
+  --surface-page: var(--mv-ink-050);
+  --surface-card: var(--mv-white);
+  --surface-sunken: var(--mv-ink-100);
+  --surface-inverse: var(--mv-black);
+  --surface-hover: var(--mv-ink-100);
+  --surface-selected: var(--mv-orange-050);
+  --surface-brand-tint: var(--mv-orange-100);
+
+  /* ---- Text ---- */
+  --text-strong: var(--mv-ink-900);
+  --text-body: var(--mv-ink-800);
+  --text-muted: var(--mv-ink-600);
+  --text-subtle: var(--mv-ink-500);
+  --text-disabled: var(--mv-ink-400);
+  --text-on-dark: var(--mv-white);
+  --text-on-orange: var(--mv-black);
+  --text-accent: var(--mv-orange-600);
+
+  /* ---- Borders ---- */
+  --border-subtle: var(--mv-ink-200);
+  --border-default: var(--mv-ink-300);
+  --border-strong: var(--mv-ink-400);
+  --border-focus: var(--mv-orange);
+
+  /* ---- Interactive ---- */
+  --action-primary-bg: var(--mv-black);
+  --action-primary-bg-hover: var(--mv-ink-800);
+  --action-primary-text: var(--mv-white);
+  --action-brand-bg: var(--mv-orange);
+  --action-brand-bg-hover: var(--mv-orange-600);
+  --action-brand-text: var(--mv-black);
+  --action-secondary-bg: var(--mv-white);
+  --action-secondary-bg-hover: var(--mv-ink-050);
+  --action-secondary-text: var(--mv-ink-900);
+  --action-secondary-border: var(--mv-ink-300);
+
+  --focus-ring: 0 0 0 3px rgba(255, 155, 4, 0.45);
+
+  /* ---- Typography ---- */
+  --font-brand: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --text-h3: 1.375rem;
+  --text-h4: 1.125rem;
+  --text-base: 0.9375rem;
+  --text-sm: 0.8125rem;
+  --text-xs: 0.6875rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --leading-tight: 1.1;
+  --leading-normal: 1.5;
+  --tracking-tight: -0.02em;
+  --tracking-caps: 0.08em;
+
+  /* ---- Spacing / radius / elevation / motion ---- */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(20, 20, 19, 0.05);
+  --shadow-sm: 0 1px 3px rgba(20, 20, 19, 0.07), 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-md: 0 4px 12px rgba(20, 20, 19, 0.08), 0 2px 4px rgba(20, 20, 19, 0.04);
+  --shadow-lg: 0 12px 28px rgba(20, 20, 19, 0.12), 0 4px 8px rgba(20, 20, 19, 0.06);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur-base: 180ms;
+}
